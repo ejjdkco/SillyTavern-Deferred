@@ -1,0 +1,17 @@
+#rightSendForm > #deferred_fetch { order: 1; }
+#rightSendForm > #deferred_fetch:not(.deferred_show) { display: none; }
+#deferred_settings .inline-drawer-content > small { display: block; }
+#deferred_history {
+    max-height: 40vh;
+    overflow-y: auto;
+    margin: 8px 0;
+}
+.deferred_row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.deferred_row .menu_button { white-space: nowrap; margin: 3px 0; }
+.deferred_list { display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.deferred_list label { display: flex; gap: 8px; align-items: center; }
